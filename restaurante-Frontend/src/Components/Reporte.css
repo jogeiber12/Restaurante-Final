@@ -1,0 +1,299 @@
+/*==================================================
+                    REPORTE
+==================================================*/
+
+.reporte-page{
+    background:var(--color-crema);
+    min-height:100vh;
+    padding:40px;
+    color:var(--color-texto);
+    font-family:'Josefin Sans',sans-serif;
+}
+
+.reporte-container{
+    max-width:1200px;
+    margin:0 auto;
+}
+
+
+/*======================
+        FILTROS
+=======================*/
+
+.reporte-fechas-row{
+
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.reporte-fecha-group{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.reporte-fecha-label{
+
+    font-weight:500;
+    color:var(--color-texto);
+}
+
+.reporte-fecha-input{
+
+    padding:10px 16px;
+    border:1px solid #DDD;
+    border-radius:10px;
+    outline:none;
+    background:#FFF;
+    font-family:'Josefin Sans',sans-serif;
+    transition:.3s;
+}
+
+.reporte-fecha-input:focus{
+
+    border-color:var(--color-secundario);
+    box-shadow:0 0 8px rgba(0,0,0,.08);
+}
+
+
+/*======================
+      SECCIONES
+=======================*/
+
+.reporte-section{
+
+    margin-bottom:35px;
+}
+
+.reporte-section-title{
+
+    display:inline-block;
+    background:var(--color-principal);
+    color:#FFF;
+    padding:10px 24px;
+    border-radius:30px;
+    font-size:15px;
+    font-weight:400;
+    margin-bottom:18px;
+}
+
+
+/*======================
+     TARJETAS RESUMEN
+=======================*/
+
+.reporte-stats-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+}
+
+.reporte-stat-card{
+
+    background:#FFF;
+    border-radius:16px;
+    padding:28px;
+    text-align:center;
+    border:1px solid #ECECEC;
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+    transition:.3s;
+}
+
+.reporte-stat-card:hover{
+
+    transform:translateY(-4px);
+}
+
+.reporte-stat-value{
+
+    font-size:2rem;
+    font-weight:600;
+    color:var(--color-principal);
+    margin-bottom:8px;
+}
+
+.reporte-stat-label{
+
+    color:var(--color-secundario);
+    font-size:15px;
+}
+
+.variant-confirmada .reporte-stat-value{
+
+    color:#2E7D32;
+}
+
+.variant-cancelada .reporte-stat-value{
+
+    color:#C62828;
+}
+
+.variant-pendiente .reporte-stat-value{
+
+    color:#B8860B;
+}
+
+
+/*======================
+      DOS COLUMNAS
+=======================*/
+
+.reporte-two-col{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:24px;
+}
+
+.reporte-two-col .reporte-section{
+
+    margin-bottom:0;
+}
+
+
+/*======================
+      TARJETAS INFO
+=======================*/
+
+.reporte-info-card{
+
+    background:#FFF;
+    border-radius:16px;
+    padding:30px;
+    border:1px solid #ECECEC;
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+}
+
+.reporte-info-centrado{
+
+    text-align:center;
+}
+
+.reporte-info-nombre{
+
+    font-size:1.4rem;
+    font-weight:500;
+    color:var(--color-principal);
+    margin-bottom:15px;
+}
+
+.reporte-info-detalle{
+
+    margin:8px 0;
+    color:var(--color-secundario);
+    font-size:15px;
+}
+
+
+/*======================
+         LISTA
+=======================*/
+
+.reporte-lista{
+
+    background:#FFF;
+    border-radius:16px;
+    padding:28px 35px;
+    list-style:disc;
+    border:1px solid #ECECEC;
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+}
+
+.reporte-lista li{
+
+    margin-bottom:12px;
+    color:var(--color-texto);
+    font-size:15px;
+}
+
+.reporte-lista li:last-child{
+
+    margin-bottom:0;
+}
+
+
+/*======================
+        BOTÓN
+=======================*/
+
+.reporte-exportar-row{
+
+    display:flex;
+    justify-content:center;
+    margin-top:35px;
+}
+
+.reporte-btn-exportar{
+
+    background:var(--color-principal);
+    color:#FFF;
+    border:none;
+    padding:14px 38px;
+    border-radius:40px;
+    cursor:pointer;
+    font-family:'Josefin Sans',sans-serif;
+    font-size:15px;
+    transition:.3s;
+}
+
+.reporte-btn-exportar:hover{
+
+    background:var(--color-secundario);
+    transform:translateY(-2px);
+}
+
+
+/*======================
+      RESPONSIVE
+=======================*/
+
+@media(max-width:900px){
+
+    .reporte-stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .reporte-two-col{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .reporte-page{
+
+        padding:25px 20px;
+    }
+
+    .reporte-fechas-row{
+
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .reporte-fecha-group{
+
+        width:100%;
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .reporte-fecha-input{
+
+        width:100%;
+    }
+
+    .reporte-stats-grid{
+
+        grid-template-columns:1fr;
+    }
+
+}

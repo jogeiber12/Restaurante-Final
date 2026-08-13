@@ -1,0 +1,360 @@
+.reservas-page {
+  background: var(--color-crema);
+  min-height: 100vh;
+  padding: 30px 40px 100px;
+  font-family: "Josefin Sans", sans-serif;
+  color: var(--color-texto);
+}
+
+.reservas-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.reservas-breadcrumb {
+  color: var(--color-secundario);
+  font-size: 14px;
+  margin-bottom: 25px;
+  letter-spacing: .3px;
+}
+
+/*======================
+      BUSCADORES
+=======================*/
+
+.reservas-search-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.reservas-search-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reservas-search-label {
+  color: var(--color-principal);
+  font-weight: 500;
+}
+
+.reservas-search-input,
+.reservas-search-select {
+  min-width: 220px;
+  padding: 11px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(0,0,0,.10);
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: inherit;
+  outline: none;
+  transition: .3s;
+}
+
+.reservas-search-input:focus,
+.reservas-search-select:focus {
+  border-color: var(--color-dorado);
+  box-shadow: 0 0 0 3px rgba(209,177,106,.18);
+}
+
+.reservas-search-select {
+  cursor: pointer;
+}
+
+/*======================
+        BOTÓN
+=======================*/
+
+.reservas-nueva-btn {
+  margin-left: auto;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 40px;
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.reservas-nueva-btn:hover {
+  background: var(--color-principal);
+  transform: translateY(-2px);
+}
+
+/*======================
+      TARJETAS
+=======================*/
+
+.reservas-cards-row {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.reservas-card {
+  flex: 1 1 220px;
+  background: var(--color-fondo);
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 18px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  transition: .3s;
+}
+
+.reservas-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(0,0,0,.12);
+}
+
+.reservas-card-title {
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--color-principal);
+  margin-bottom: 14px;
+}
+
+.reservas-card-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.reservas-card-icon {
+  margin-right: 2px;
+}
+
+.reservas-card-subtitle {
+  font-size: 13px;
+  color: var(--color-secundario);
+}
+
+.badge-total {
+  background: #ece3cf;
+  color: #6d5938;
+}
+
+.badge-pendientes {
+  background: #f8ebc7;
+  color: #9b6d00;
+}
+
+.badge-confirmadas {
+  background: #d7ecd8;
+  color: #2f6d3d;
+}
+
+.badge-canceladas {
+  background: #f7d7d4;
+  color: #b53a2d;
+}
+
+/*======================
+        TABLA
+=======================*/
+
+.reservas-table-wrapper {
+  background: var(--color-fondo);
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.reservas-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reservas-table thead tr {
+  background: var(--color-crema);
+}
+
+.reservas-table th {
+  padding: 16px 20px;
+  text-align: left;
+  color: var(--color-principal);
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+
+.reservas-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: var(--color-texto);
+}
+
+.reservas-table tbody tr {
+  border-bottom: 1px solid rgba(0,0,0,.05);
+  transition: .25s;
+}
+
+.reservas-table tbody tr:hover {
+  background: rgba(209,177,106,.08);
+}
+
+.estado-pendiente {
+  color: #b7830a;
+  font-weight: 600;
+}
+
+.estado-confirmada {
+  color: #2f7a40;
+  font-weight: 600;
+}
+
+.estado-cancelada {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.reservas-estado-tabla {
+  padding: 35px;
+  text-align: center;
+  color: var(--color-secundario);
+  font-style: italic;
+}
+
+.reservas-error {
+  padding: 14px 18px;
+  background: #f8d7da;
+  color: #842029;
+  font-weight: 600;
+}
+
+/*======================
+      ACCIONES
+=======================*/
+
+.reservas-acciones {
+  display: flex;
+  gap: 12px;
+}
+
+.reservas-icon-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: var(--color-crema);
+  cursor: pointer;
+  transition: .25s;
+}
+
+.reservas-icon-btn:hover {
+  background: var(--color-dorado);
+  transform: scale(1.08);
+}
+
+/*======================
+      PAGINACIÓN
+=======================*/
+
+.reservas-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 22px;
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  font-size: 14px;
+  border-radius: 0 0 18px 18px;
+}
+
+.reservas-pagination-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.reservas-page-arrow {
+  border: none;
+  background: transparent;
+  color: var(--color-blanco);
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.reservas-page-arrow:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.reservas-page-number {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-blanco);
+  cursor: pointer;
+  transition: .25s;
+}
+
+.reservas-page-number:hover {
+  background: rgba(255,255,255,.18);
+}
+
+.reservas-page-number.active {
+  background: var(--color-dorado);
+  color: var(--color-principal);
+  font-weight: 600;
+}
+
+/*======================
+      RESPONSIVE
+=======================*/
+
+@media (max-width: 900px) {
+
+  .reservas-page {
+    padding: 25px 20px 80px;
+  }
+
+  .reservas-search-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .reservas-search-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .reservas-search-input,
+  .reservas-search-select {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .reservas-nueva-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .reservas-cards-row {
+    flex-direction: column;
+  }
+
+  .reservas-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .reservas-pagination {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

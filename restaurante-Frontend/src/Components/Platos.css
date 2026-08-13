@@ -1,0 +1,277 @@
+.platos-page {
+  background: var(--color-crema);
+  min-height: 100vh;
+  padding: 30px 40px 100px;
+  font-family: "Josefin Sans", sans-serif;
+  color: var(--color-texto);
+}
+
+.platos-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/*======================
+        TÍTULO
+=======================*/
+
+.platos-title-bar {
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  text-align: center;
+  padding: 16px;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+/*======================
+      FILA SUPERIOR
+=======================*/
+
+.platos-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.platos-search-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.platos-search-label {
+  color: var(--color-principal);
+  font-weight: 500;
+}
+
+.platos-search-input {
+  min-width: 240px;
+  padding: 11px 18px;
+  border: 1px solid rgba(0,0,0,.10);
+  border-radius: 30px;
+  outline: none;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: inherit;
+  transition: .3s;
+}
+
+.platos-search-input:focus {
+  border-color: var(--color-dorado);
+  box-shadow: 0 0 0 3px rgba(209,177,106,.18);
+}
+
+.platos-top-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/*======================
+        BOTONES
+=======================*/
+
+.platos-btn-primary {
+  padding: 12px 26px;
+  border: none;
+  border-radius: 40px;
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.platos-btn-primary:hover {
+  background: var(--color-principal);
+  transform: translateY(-2px);
+}
+
+/*======================
+        TABLA
+=======================*/
+
+.platos-table-wrapper {
+  background: var(--color-fondo);
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.platos-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.platos-table thead tr {
+  background: var(--color-crema);
+}
+
+.platos-table th {
+  padding: 16px 20px;
+  text-align: left;
+  color: var(--color-principal);
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+
+.platos-table td {
+  padding: 16px 20px;
+  color: var(--color-texto);
+  font-size: 14px;
+  border-bottom: 1px solid rgba(0,0,0,.05);
+}
+
+.platos-table tbody tr {
+  transition: .25s;
+}
+
+.platos-table tbody tr:nth-child(even) {
+  background: rgba(0,0,0,.02);
+}
+
+.platos-table tbody tr:hover {
+  background: rgba(209,177,106,.08);
+}
+
+.estado-disponible {
+  color: #2f7a40;
+  font-weight: 600;
+}
+
+.estado-agotado {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+/*======================
+       ACCIONES
+=======================*/
+
+.platos-acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.platos-icon-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: var(--color-crema);
+  cursor: pointer;
+  transition: .25s;
+}
+
+.platos-icon-btn:hover {
+  background: var(--color-dorado);
+  transform: scale(1.08);
+}
+
+/*======================
+      PAGINACIÓN
+=======================*/
+
+.platos-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  padding: 16px 22px;
+  border-radius: 0 0 18px 18px;
+  font-size: 14px;
+}
+
+.platos-pagination-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.platos-page-arrow {
+  border: none;
+  background: transparent;
+  color: var(--color-blanco);
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.platos-page-arrow:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.platos-page-number {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-blanco);
+  cursor: pointer;
+  transition: .25s;
+}
+
+.platos-page-number:hover {
+  background: rgba(255,255,255,.18);
+}
+
+.platos-page-number.active {
+  background: var(--color-dorado);
+  color: var(--color-principal);
+  font-weight: 600;
+}
+
+/*======================
+      RESPONSIVE
+=======================*/
+
+@media (max-width: 900px) {
+
+  .platos-page {
+    padding: 25px 20px 80px;
+  }
+
+  .platos-top-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .platos-search-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .platos-search-input {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .platos-top-buttons {
+    width: 100%;
+  }
+
+  .platos-btn-primary {
+    width: 100%;
+  }
+
+  .platos-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .platos-pagination {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

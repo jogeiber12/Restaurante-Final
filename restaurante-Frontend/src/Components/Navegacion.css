@@ -1,0 +1,114 @@
+/* Desde aca empiezo a modificar */
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600&display=swap');
+
+.barra-nav{
+    background: #FEF8F2;
+    border-top: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    padding: 22px 0;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+.barra-nav .navbar-nav{
+    gap: 35px;
+    align-items: center;
+}
+
+.barra-nav .nav-link{
+    color: #2f2a28 !important; /* MÁS OSCURO para mejor lectura */
+    font-size: 15px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: relative;
+    padding: 6px 0;
+    transition: all 0.35s ease;
+}
+
+.barra-nav .nav-link::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0%;
+    height: 1px;
+    background: #7C6C50;
+    transition: all 0.35s ease;
+    transform: translateX(-50%);
+}
+
+.barra-nav .nav-link:hover{
+    color: #7C6C50 !important;
+    letter-spacing: 3px;
+}
+
+.barra-nav .nav-link:hover::after{
+    width: 100%;
+}
+
+.navbar-brand img{
+    height: 70px; /* un poco más grande para que destaque */
+    filter: none; /* quitamos el efecto apagado */
+    opacity: 1;
+}
+
+.barra-nav .btn{
+    background: transparent;
+    color: #4C403D;
+    border: 1px solid #7C6C50;
+    padding: 6px 16px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.barra-nav .btn:hover{
+    background: #7C6C50;
+    color: #E8D8C8;
+}
+
+.navbar-brand img{
+    height: 70px;
+    transition: all 0.3s ease;
+}
+
+/* efecto al pasar el mouse */
+.navbar-brand img:hover{
+    transform: scale(1.08);
+    filter: drop-shadow(0 6px 12px rgba(0,0,0,.15));
+}
+
+.nav-icon img{
+    height: 22px;
+    transition: all 0.35s ease;
+    opacity: 0.9;
+    filter: brightness(0.6) contrast(1.2); /* MÁS OSCURO */
+}
+
+.nav-icon img:hover{
+    transform: translateY(-1px) scale(1.06);
+    opacity: 1;
+    filter: brightness(0.45) contrast(1.2) drop-shadow(0 6px 14px rgba(0,0,0,.12));
+}
+
+.barra-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* empuja los links hacia la derecha */
+.barra-nav .navbar-collapse{
+    flex-grow: 0;
+}
+
+/* asegura que el logo quede a la izquierda */
+.navbar-brand{
+    margin-left: 10px;
+}
+
+/* empuja menú más a la derecha si quieres más separación */
+.barra-nav .navbar-nav{
+    margin-right: 20px;
+}

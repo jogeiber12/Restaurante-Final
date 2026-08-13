@@ -1,0 +1,669 @@
+/* =========================================================
+   PÁGINA MESAS
+========================================================= */
+
+.mesas-page {
+    background: var(--color-crema);
+    min-height: 100vh;
+    padding: 30px 40px 100px;
+    font-family: "Josefin Sans", sans-serif;
+    color: var(--color-texto);
+}
+
+.mesas-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   FILA SUPERIOR
+========================================================= */
+
+.mesas-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.mesas-zona-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mesas-zona-label {
+    color: var(--color-principal);
+    font-weight: 500;
+}
+
+.mesas-zona-select {
+    min-width: 180px;
+    padding: 11px 18px;
+
+    border: 1px solid #DCD8D2;
+    border-radius: 30px;
+
+    background: #FFFFFF;
+    color: var(--color-texto);
+
+    font-family: inherit;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.mesas-zona-select:focus {
+    border-color: #B8A889;
+
+    box-shadow:
+        0 0 0 3px rgba(184, 168, 137, 0.15);
+}
+
+
+/* =========================================================
+   BOTÓN AGREGAR MESA
+========================================================= */
+
+.mesas-btn-primary {
+    padding: 12px 28px;
+
+    border: none;
+    border-radius: 40px;
+
+    background: var(--color-secundario);
+    color: var(--color-blanco);
+
+    font-family: inherit;
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.mesas-btn-primary:hover {
+    background: var(--color-principal);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   TÍTULO DE ZONA
+========================================================= */
+
+.mesas-zona-titulo {
+    background: var(--color-secundario);
+    color: var(--color-blanco);
+
+    padding: 16px 24px;
+
+    border-radius: 18px 18px 0 0;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    letter-spacing: 0.5px;
+
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   GRID MESAS
+========================================================= */
+
+.mesas-grid {
+    background: #FFFFFF;
+
+    border: 1px solid #E4E0DB;
+    border-top: none;
+
+    border-radius: 0 0 18px 18px;
+
+    padding: 30px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 24px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.06);
+
+    min-height: 150px;
+}
+
+.mesas-vacio {
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    color: var(--color-secundario);
+
+    font-style: italic;
+}
+
+
+/* =========================================================
+   TARJETA MESA
+========================================================= */
+
+.mesa-card {
+    background: #FFFFFF;
+
+    border: 1px solid #E5E1DC;
+
+    border-radius: 18px;
+
+    padding: 28px 24px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    text-align: center;
+
+    min-height: 190px;
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.06);
+
+    transition:
+        0.3s ease;
+}
+
+.mesa-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 30px rgba(0, 0, 0, 0.09);
+}
+
+
+/* =========================================================
+   NOMBRE MESA
+========================================================= */
+
+.mesa-card-header {
+    font-size: 22px;
+
+    font-weight: 600;
+
+    color: #171717;
+
+    margin-bottom: 16px;
+}
+
+
+/* =========================================================
+   INFORMACIÓN MESA
+========================================================= */
+
+.mesa-card-body p {
+    margin: 8px 0;
+
+    color: #7A746E;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   ESTADO GENERAL
+========================================================= */
+
+.mesa-card-estado {
+    display: inline-block;
+
+    margin-top: 14px;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   LIBRE
+========================================================= */
+
+.estado-libre {
+    background: #F0EFED;
+
+    color: #625D57;
+}
+
+
+/* =========================================================
+   OCUPADA
+========================================================= */
+
+.estado-ocupada {
+    background: #E7E3DE;
+
+    color: #665E55;
+}
+
+
+/* =========================================================
+   RESERVA
+========================================================= */
+
+.estado-reserva {
+    background: #EEE7D8;
+
+    color: #78694E;
+}
+
+
+/* =========================================================
+   FUERA DE SERVICIO
+========================================================= */
+
+.estado-fuera-servicio {
+    background: #EAE9E7;
+
+    color: #77736D;
+}
+
+
+/* =========================================================
+   ACCIONES
+========================================================= */
+
+.mesa-card-acciones {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-top: 16px;
+}
+
+.mesas-icon-btn {
+    width: 36px;
+    height: 36px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #F1EFEC;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.mesas-icon-btn:hover {
+    background: #D9CCB4;
+
+    transform: scale(1.08);
+}
+
+
+/* =========================================================
+   PAGINACIÓN
+========================================================= */
+
+.mesas-pagination {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: var(--color-secundario);
+
+    color: var(--color-blanco);
+
+    padding: 16px 22px;
+
+    border-radius: 0 0 18px 18px;
+
+    font-size: 14px;
+}
+
+.mesas-pagination-btns {
+    display: flex;
+
+    gap: 8px;
+}
+
+.mesas-page-arrow {
+    border: none;
+
+    background: transparent;
+
+    color: var(--color-blanco);
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+.mesas-page-arrow:disabled {
+    opacity: 0.4;
+
+    cursor: not-allowed;
+}
+
+.mesas-page-number {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: var(--color-blanco);
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.mesas-page-number:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.mesas-page-number.active {
+    background: var(--color-dorado);
+
+    color: var(--color-principal);
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   ESTADO GENERAL DE LA MESA
+   LIBRE / FUERA DE SERVICIO
+========================================================= */
+
+.mesa-estado-badge {
+    display: inline-block;
+
+    margin-top: 8px;
+
+    padding: 6px 18px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   MESA LIBRE
+========================================================= */
+
+.mesa-badge-libre {
+    background-color: #F0EFED;
+
+    color: #625D57;
+}
+
+
+/* =========================================================
+   FUERA DE SERVICIO
+========================================================= */
+
+.mesa-badge-fuera {
+    background-color: #EAE9E7;
+
+    color: #77736D;
+}
+
+
+/* =========================================================
+   TURNOS DE HOY
+========================================================= */
+
+.mesa-turnos {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-top: 12px;
+}
+
+.mesa-turno {
+    border-radius: 10px;
+
+    padding: 10px 12px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+/* =========================================================
+   RESERVA PENDIENTE
+   DORADO APAGADO
+========================================================= */
+
+.mesa-turno-pendiente {
+    background-color: #F3EEE3;
+
+    border: 1px solid #D8C9AA;
+}
+
+
+/* =========================================================
+   RESERVA CONFIRMADA
+   GRIS / BEIGE ELEGANTE
+========================================================= */
+
+.mesa-turno-confirmada {
+    background-color: #ECEAE6;
+
+    border: 1px solid #D0CBC3;
+}
+
+
+/* =========================================================
+   INFORMACIÓN TURNO
+========================================================= */
+
+.mesa-turno-info {
+    font-size: 12.5px;
+
+    color: #3A3530;
+
+    font-weight: 600;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   ESTADO DEL TURNO
+========================================================= */
+
+.mesa-turno-estado {
+    font-size: 10.5px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+
+    padding: 2px 8px;
+
+    border-radius: 10px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   PENDIENTE
+========================================================= */
+
+.mesa-turno-pendiente .mesa-turno-estado {
+    background-color: #DCCDAE;
+
+    color: #6F5E3F;
+}
+
+
+/* =========================================================
+   CONFIRMADA
+========================================================= */
+
+.mesa-turno-confirmada .mesa-turno-estado {
+    background-color: #D6D2CC;
+
+    color: #5B554E;
+}
+
+
+/* =========================================================
+   BOTÓN CANCELAR / LIBERAR
+========================================================= */
+
+.mesa-btn-liberar {
+    align-self: flex-start;
+
+    background-color: #81786F;
+
+    color: #FFFFFF;
+
+    border: none;
+
+    border-radius: 16px;
+
+    padding: 6px 12px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.mesa-btn-liberar:hover {
+    background-color: #5E574F;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   BORDE LATERAL SEGÚN ESTADO
+========================================================= */
+
+
+/* ---------------------------------------------------------
+   PENDIENTE
+   Dorado apagado
+--------------------------------------------------------- */
+
+.mesa-card-pendiente {
+    border-left: 4px solid #C3A86B;
+}
+
+
+/* ---------------------------------------------------------
+   CONFIRMADA
+   Café / gris cálido
+--------------------------------------------------------- */
+
+.mesa-card-confirmada {
+    border-left: 4px solid #8C8276;
+}
+
+
+/* ---------------------------------------------------------
+   FUERA DE SERVICIO
+   Gris neutro
+--------------------------------------------------------- */
+
+.mesa-card-fuera {
+    border-left: 4px solid #B7B3AD;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .mesas-page {
+        padding: 25px 20px 80px;
+    }
+
+    .mesas-top-row {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .mesas-zona-group {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .mesas-zona-select {
+        width: 100%;
+
+        min-width: auto;
+    }
+
+    .mesas-btn-primary {
+        width: 100%;
+    }
+
+    .mesas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mesas-pagination {
+        flex-direction: column;
+
+        gap: 12px;
+
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .mesas-grid {
+        grid-template-columns: 1fr;
+
+        padding: 20px;
+    }
+}
